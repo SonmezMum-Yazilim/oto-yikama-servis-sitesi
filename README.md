@@ -5,9 +5,9 @@ Oto yıkama / detailing / oto servis için tek sayfalık, mobil uyumlu tanıtım
 **Canlı:** https://sonmezmum-yazilim.github.io/oto-yikama-servis-sitesi/
 
 ## Bölümler
-- Tam ekran köpüklü yıkama fotoğraflı giriş
+- Yıkama bölmesi fotoğraflı giriş
 - Paketler: araç tipine göre (Sedan / SUV / Ticari) değişen fiyatlar, her paket için "Fiyat Sor"
-- Sürüklemeli önce / sonra karşılaştırması (Pasta Cila, Seramik Kaplama, Far Temizliği)
+- Sürüklemeli önce / sonra karşılaştırması (Dış Yıkama, Pasta Cila, Koltuk Yıkama)
 - Oto servis hizmetleri (her biri hazır WhatsApp mesajıyla)
 - 30 saniyelik fiyat formu → mesaj WhatsApp'ta hazır açılır
 - Yorumlar, konum (koyu harita), saatler, yol tarifi

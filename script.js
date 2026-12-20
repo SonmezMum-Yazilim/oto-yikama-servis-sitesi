@@ -62,12 +62,6 @@ $$(".reveal").forEach((el) => {
   io.observe(el);
 });
 
-/* ---------- Boş randevu (görsel canlılık) ---------- */
-(function slots() {
-  const h = new Date().getHours();
-  $("#slotsLeft").textContent = h < 12 ? 6 : h < 16 ? 4 : 2;
-})();
-
 /* ---------- Paketler: araç tipi ---------- */
 const vLabels = { sedan: "Sedan / Hatchback", suv: "SUV / Crossover", van: "Ticari / Minivan" };
 let vType = "sedan";
@@ -94,9 +88,9 @@ updatePkgLinks();
 
 /* ---------- Önce / Sonra ---------- */
 const BA = [
-  { id: "photo-1494976388531-d1058494cdd8", desc: "<b>Ford Mustang · Pasta Cila</b> — Hare ve ince çizikler 3 aşamalı makine pasta ile giderildi, koruyucu wax uygulandı.", msg: "Merhaba, aracıma pasta cila yaptırmak istiyorum. Fiyat alabilir miyim?" },
-  { id: "photo-1601362840469-51e4d8d58785", desc: "<b>BMW 7 Serisi · Seramik Kaplama</b> — Pasta cila sonrası 9H seramik kaplama; ayna parlaklığı ve su itici yüzey.", msg: "Merhaba, aracıma seramik kaplama yaptırmak istiyorum. Fiyat alabilir miyim?" },
-  { id: "photo-1489824904134-891ab64532f1", desc: "<b>Far Temizliği</b> — Sararmış ve matlaşmış farlar zımpara + polisaj ile şeffaflaştırıldı, UV koruma uygulandı.", msg: "Merhaba, far temizliği yaptırmak istiyorum. Fiyat alabilir miyim?" },
+  { id: "photo-1666335009171-3ddc17937d6d", desc: "<b>Renault Clio · Detaylı Dış Yıkama</b> — Yol kiri, zift ve böcek lekeleri temizlendi, jantlar demir tozundan arındırıldı.", msg: "Merhaba, aracım için detaylı dış yıkama fiyatı almak istiyorum." },
+  { id: "photo-1642130204821-74126d1cb88e", desc: "<b>Toyota Corolla · Pasta Cila</b> — Matlaşan boya ve ince çizikler 3 aşamalı makine pasta ile giderildi, koruyucu wax uygulandı.", msg: "Merhaba, aracıma pasta cila yaptırmak istiyorum. Fiyat alabilir miyim?" },
+  { id: "photo-1684324286366-d4b241077b11", desc: "<b>Kumaş Koltuk · Koltuk Yıkama</b> — Lekeler köpük ve vakumlu makineyle çıkarıldı, koltuklar aynı gün kurutuldu.", msg: "Merhaba, aracımın koltuklarını yıkatmak istiyorum. Fiyat alabilir miyim?" },
 ];
 const compare = $("#compare");
 const range = $("#baRange");
