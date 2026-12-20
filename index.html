@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KARBON — Oto Yıkama, Detailing & Servis · Nilüfer, Bursa</title>
+  <meta name="description" content="KARBON: iç-dış yıkama, pasta cila, seramik kaplama, far temizliği ve periyodik bakım. Aracınızın fotoğrafını gönderin, WhatsApp'tan 5 dakikada fiyat alın." />
+  <meta name="theme-color" content="#0B0B0D" />
+  <meta property="og:title" content="KARBON — Oto Yıkama, Detailing & Servis" />
+  <meta property="og:description" content="Aracınız yeni gibi parlasın. WhatsApp'tan fiyat sorun." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1200&h=630&q=80" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230B0B0D'/%3E%3Cpath d='M38 12 18 36h12l-4 16 20-24H34l4-16Z' fill='%23FF4D1A'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="KARBON ana sayfa">
+        <span class="logo__mark"><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span>
+        <span class="logo__text">KARBON<small>Oto Bakım & Detailing</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <a href="#paketler">Paketler</a>
+        <a href="#once-sonra">Önce / Sonra</a>
+        <a href="#servis">Servis</a>
+        <a href="#konum">Konum</a>
+        <a class="btn btn--wa nav__cta js-wa" href="#fiyat" data-msg="Merhaba, aracım için fiyat almak istiyorum.">
+          <svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Fiyat Sor
+        </a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg"><img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=2000&q=80" alt="Köpüklü yıkama yapılan siyah spor otomobil" fetchpriority="high" /></div>
+      <div class="container hero__inner">
+        <p class="tag reveal"><span class="tag__dot"></span> Bugün <b id="slotsLeft">4</b> boş randevu kaldı</p>
+        <h1 class="hero__title reveal">Aracınız<br /><span class="stroke">yeni gibi</span><br /><span class="accent">parlasın.</span></h1>
+        <p class="hero__lead reveal">İç-dış yıkamadan seramik kaplamaya, pasta cilasından periyodik bakıma kadar. Aracınızın fotoğrafını gönderin, <b>5 dakikada net fiyat</b> verelim.</p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--wa btn--xl js-wa" href="#fiyat" data-msg="Merhaba, aracım için fiyat almak istiyorum.">
+            <svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> WhatsApp'tan Fiyat Sor
+          </a>
+          <a class="btn btn--outline btn--xl" href="#paketler">Paketleri Gör</a>
+        </div>
+        <ul class="hero__stats reveal">
+          <li><b>45<small>dk</small></b><span>Ortalama yıkama</span></li>
+          <li><b>12K<small>+</small></b><span>Parlatılan araç</span></li>
+          <li><b>4.9<small>★</small></b><span>Google puanı</span></li>
+          <li><b>2<small>yıl</small></b><span>Kaplama garantisi</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ŞERİT -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip__track">
+        <span>İç-Dış Yıkama</span><i>/</i><span>Pasta Cila</span><i>/</i><span>Seramik Kaplama</span><i>/</i><span>Far Temizliği</span><i>/</i><span>Koltuk Yıkama</span><i>/</i><span>Periyodik Bakım</span><i>/</i>
+        <span>İç-Dış Yıkama</span><i>/</i><span>Pasta Cila</span><i>/</i><span>Seramik Kaplama</span><i>/</i><span>Far Temizliği</span><i>/</i><span>Koltuk Yıkama</span><i>/</i><span>Periyodik Bakım</span><i>/</i>
+      </div>
+    </div>
+
+    <!-- PAKETLER -->
+    <section class="section packages" id="paketler">
+      <div class="container">
+        <div class="head head--row">
+          <div>
+            <p class="eyebrow reveal">Paketler</p>
+            <h2 class="h2 reveal">Aracınıza <span class="accent">uygun paketi</span> seçin</h2>
+          </div>
+          <div class="vtype reveal" role="radiogroup" aria-label="Araç tipi">
+            <button class="vtype__btn is-active" role="radio" aria-checked="true" data-v="sedan">
+              <svg viewBox="0 0 24 24"><use href="#i-sedan"/></svg> Sedan / Hatchback
+            </button>
+            <button class="vtype__btn" role="radio" aria-checked="false" data-v="suv">
+              <svg viewBox="0 0 24 24"><use href="#i-suv"/></svg> SUV / Crossover
+            </button>
+            <button class="vtype__btn" role="radio" aria-checked="false" data-v="van">
+              <svg viewBox="0 0 24 24"><use href="#i-van"/></svg> Ticari / Minivan
+            </button>
+          </div>
+        </div>
+
+        <div class="pkg-grid">
+          <article class="pkg reveal" data-name="Hızlı Yıkama" data-sedan="350" data-suv="450" data-van="550">
+            <p class="pkg__time"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 30 dk</p>
+            <h3>Hızlı<br />Yıkama</h3>
+            <p class="pkg__price"><span class="cur">₺</span><span class="amt">350</span></p>
+            <ul>
+              <li>Köpüklü dış yıkama</li>
+              <li>Jant & lastik temizliği</li>
+              <li>İç süpürme</li>
+              <li>Cam silme</li>
+            </ul>
+            <a class="btn btn--line js-pkg" href="#">Fiyat Sor</a>
+          </article>
+          <article class="pkg pkg--hot reveal" data-name="Detaylı İç-Dış Temizlik" data-sedan="1.250" data-suv="1.500" data-van="1.750">
+            <span class="pkg__badge">En popüler</span>
+            <p class="pkg__time"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 2,5 saat</p>
+            <h3>Detaylı<br />İç-Dış</h3>
+            <p class="pkg__price"><span class="cur">₺</span><span class="amt">1.250</span></p>
+            <ul>
+              <li>Hızlı Yıkama'daki her şey</li>
+              <li>Koltuk & döşeme yıkama</li>
+              <li>Torpido, kapı içi detay</li>
+              <li>Motor bölmesi temizliği</li>
+              <li>Ozon ile koku giderme</li>
+            </ul>
+            <a class="btn btn--wa js-pkg" href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Fiyat Sor</a>
+          </article>
+          <article class="pkg reveal" data-name="Pasta Cila" data-sedan="2.400" data-suv="2.900" data-van="3.400">
+            <p class="pkg__time"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 5 saat</p>
+            <h3>Pasta<br />Cila</h3>
+            <p class="pkg__price"><span class="cur">₺</span><span class="amt">2.400</span></p>
+            <ul>
+              <li>3 aşamalı makine pasta</li>
+              <li>Çizik & hare giderme</li>
+              <li>Far parlatma</li>
+              <li>Koruyucu wax</li>
+            </ul>
+            <a class="btn btn--line js-pkg" href="#">Fiyat Sor</a>
+          </article>
+          <article class="pkg pkg--dark reveal" data-name="Seramik Kaplama" data-sedan="7.500" data-suv="9.000" data-van="10.500">
+            <span class="pkg__badge pkg__badge--alt">2 yıl garanti</span>
+            <p class="pkg__time"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> 1 gün</p>
+            <h3>Seramik<br />Kaplama</h3>
+            <p class="pkg__price"><span class="from">başlangıç</span><span class="cur">₺</span><span class="amt">7.500</span></p>
+            <ul>
+              <li>Pasta cila dahil</li>
+              <li>9H nano seramik</li>
+              <li>Su itici, kolay temizlik</li>
+              <li>Sertifikalı garanti belgesi</li>
+            </ul>
+            <a class="btn btn--line js-pkg" href="#">Fiyat Sor</a>
+          </article>
+        </div>
+        <p class="pkg-note reveal">Fiyatlar araç durumuna göre değişebilir. Net fiyat için aracınızın 2-3 fotoğrafını WhatsApp'tan göndermeniz yeterli.</p>
+      </div>
+    </section>
+
+    <!-- ÖNCE / SONRA -->
+    <section class="section ba" id="once-sonra">
+      <div class="container">
+        <div class="head head--center">
+          <p class="eyebrow reveal">Önce / Sonra</p>
+          <h2 class="h2 reveal">Farkı <span class="accent">kendiniz görün</span></h2>
+          <p class="head__sub reveal">Çizgiyi sağa sola sürükleyin.</p>
+        </div>
+
+        <div class="ba-tabs reveal" role="tablist">
+          <button class="ba-tab is-active" data-ba="0">Pasta Cila</button>
+          <button class="ba-tab" data-ba="1">Seramik Kaplama</button>
+          <button class="ba-tab" data-ba="2">Far Temizliği</button>
+        </div>
+
+        <div class="compare reveal" id="compare" style="--pos: 50%">
+          <img class="compare__img compare__after" id="baAfter" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&h=900&q=80" alt="İşlem sonrası parlak araç" draggable="false" />
+          <div class="compare__before">
+            <img class="compare__img" id="baBefore" src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1600&h=900&q=80" alt="İşlem öncesi kirli ve mat araç" draggable="false" />
+            <svg class="dirt" preserveAspectRatio="none" viewBox="0 0 1600 900" aria-hidden="true"><rect width="1600" height="900" filter="url(#grime)"/><rect width="1600" height="900" filter="url(#specks)" opacity=".55"/></svg>
+          </div>
+          <span class="compare__label compare__label--l">Önce</span>
+          <span class="compare__label compare__label--r">Sonra</span>
+          <div class="compare__handle" aria-hidden="true"><span><svg viewBox="0 0 24 24"><use href="#i-arrows"/></svg></span></div>
+          <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="Önce / sonra karşılaştırma" id="baRange" />
+        </div>
+        <div class="ba-meta reveal">
+          <p id="baDesc"><b>Ford Mustang · Pasta Cila</b> — Hare ve ince çizikler 3 aşamalı makine pasta ile giderildi, koruyucu wax uygulandı.</p>
+          <a class="btn btn--wa js-wa" id="baCta" href="#" data-msg="Merhaba, aracıma pasta cila yaptırmak istiyorum. Fiyat alabilir miyim?"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> Bu işlem için fiyat sor</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVİS -->
+    <section class="section service" id="servis">
+      <div class="container service__grid">
+        <div class="service__media reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&h=1100&q=80" alt="Motor bölmesinde çalışan usta" />
+          <div class="service__badge"><b>Yetkili</b><span>servis kalitesi,<br />sanayi fiyatı</span></div>
+        </div>
+        <div>
+          <p class="eyebrow reveal">Oto Servis</p>
+          <h2 class="h2 reveal">Yıkatırken <span class="accent">bakımını da</span> yaptırın</h2>
+          <p class="lead reveal">Aracınız yıkanırken ustalarımız bakımını yapar. Orijinal ve muadil parça seçeneği, yapılan her işlem için fatura ve dijital servis kaydı.</p>
+          <div class="svc-grid">
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, periyodik bakım için fiyat almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-oil"/></svg><b>Periyodik Bakım</b><span>Yağ, filtreler, kontrol</span></a>
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, fren balata/disk değişimi için fiyat almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-brake"/></svg><b>Fren Sistemi</b><span>Balata, disk, hidrolik</span></a>
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, lastik değişimi/rot balans için fiyat almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-tire"/></svg><b>Lastik & Rot Balans</b><span>Değişim, saklama oteli</span></a>
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, klima gazı dolumu için fiyat almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-snow"/></svg><b>Klima Gazı</b><span>Dolum & polen filtresi</span></a>
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, arıza tespiti (diagnostik) için bilgi almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-scan"/></svg><b>Arıza Tespiti</b><span>Bilgisayarlı diagnostik</span></a>
+            <a class="svc reveal js-wa" href="#" data-msg="Merhaba, akü değişimi için fiyat almak istiyorum. Araç marka/model:"><svg viewBox="0 0 24 24"><use href="#i-battery"/></svg><b>Akü & Elektrik</b><span>Test, değişim</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FİYAT SOR FORMU -->
+    <section class="section quote" id="fiyat">
+      <div class="container quote__grid">
+        <div>
+          <p class="eyebrow reveal">Hızlı Fiyat</p>
+          <h2 class="h2 reveal">30 saniyede<br /><span class="accent">fiyat sorun.</span></h2>
+          <p class="lead reveal">Seçimlerinizi yapın, mesajınız WhatsApp'ta hazır olarak açılsın. Aracınızın fotoğrafını ekleyin, net fiyatı hemen iletelim.</p>
+          <ul class="checks reveal">
+            <li>Ortalama 5 dakikada dönüş</li>
+            <li>Ücretsiz ön ekspertiz & çizik analizi</li>
+            <li>Bekleme salonu, ücretsiz kahve & Wi-Fi</li>
+          </ul>
+        </div>
+        <form class="qform reveal" id="quoteForm" novalidate>
+          <fieldset>
+            <legend>1. Araç tipi</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="vtype" value="Sedan / Hatchback" checked /><span>Sedan / Hatchback</span></label>
+              <label class="chip"><input type="radio" name="vtype" value="SUV / Crossover" /><span>SUV / Crossover</span></label>
+              <label class="chip"><input type="radio" name="vtype" value="Ticari / Minivan" /><span>Ticari / Minivan</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>2. Ne istiyorsunuz? <small>(birden fazla seçebilirsiniz)</small></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="svc" value="Hızlı Yıkama" /><span>Hızlı Yıkama</span></label>
+              <label class="chip"><input type="checkbox" name="svc" value="Detaylı İç-Dış Temizlik" checked /><span>Detaylı İç-Dış</span></label>
+              <label class="chip"><input type="checkbox" name="svc" value="Pasta Cila" /><span>Pasta Cila</span></label>
+              <label class="chip"><input type="checkbox" name="svc" value="Seramik Kaplama" /><span>Seramik Kaplama</span></label>
+              <label class="chip"><input type="checkbox" name="svc" value="Far Temizliği" /><span>Far Temizliği</span></label>
+              <label class="chip"><input type="checkbox" name="svc" value="Periyodik Bakım" /><span>Periyodik Bakım</span></label>
+            </div>
+          </fieldset>
+          <div class="qrow">
+            <label>3. Marka / Model
+              <input type="text" name="car" placeholder="Örn. Renault Clio 2019" autocomplete="off" />
+            </label>
+            <label>Adınız
+              <input type="text" name="name" placeholder="Ad Soyad" autocomplete="name" />
+            </label>
+          </div>
+          <button class="btn btn--wa btn--xl btn--block" type="submit"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> WhatsApp'ta Fiyat Al</button>
+          <p class="qform__err" id="quoteErr" role="alert"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- YORUMLAR -->
+    <section class="section reviews">
+      <div class="container">
+        <div class="head head--row">
+          <div>
+            <p class="eyebrow reveal">Yorumlar</p>
+            <h2 class="h2 reveal">4.9 <span class="accent">★</span> · 860+ yorum</h2>
+          </div>
+        </div>
+        <div class="rev-grid">
+          <blockquote class="rev reveal"><div class="stars">★★★★★</div><p>“Seramik kaplama yaptırdım, 1 yıl oldu hâlâ su boncuk boncuk akıyor. Fiyatı WhatsApp'tan sorup aynı gün randevu aldım.”</p><cite><b>Emre K.</b> · BMW 320i</cite></blockquote>
+          <blockquote class="rev reveal"><div class="stars">★★★★★</div><p>“Çocuklu araç düşünün, koltuklar berbattı. Detaylı iç temizlikten sonra galeriden yeni çıkmış gibi oldu.”</p><cite><b>Gizem A.</b> · Peugeot 3008</cite></blockquote>
+          <blockquote class="rev reveal"><div class="stars">★★★★★</div><p>“Yağ bakımı ve yıkamayı aynı anda yaptılar, ben kahvemi içerken bitti. Fiyatlar sanayiden bile uygun.”</p><cite><b>Serkan T.</b> · Fiat Egea</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONUM -->
+    <section class="section location" id="konum">
+      <div class="container loc-grid">
+        <div class="loc-info">
+          <p class="eyebrow reveal">Konum & Saatler</p>
+          <h2 class="h2 reveal">Bizi <span class="accent">bulun</span></h2>
+          <div class="open reveal" id="openStatus"><i></i><span>—</span></div>
+          <ul class="loc-list reveal">
+            <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg><div><b>Beşevler Küçük Sanayi Sitesi</b>12. Blok No: 7, Nilüfer / Bursa</div></li>
+            <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg><div><b>Pazartesi – Cumartesi</b>08:30 – 19:30 <em>· Pazar 10:00 – 17:00</em></div></li>
+            <li><svg viewBox="0 0 24 24"><use href="#i-car"/></svg><div><b>Ücretsiz otopark</b>15 araçlık kapalı alan</div></li>
+          </ul>
+          <div class="loc-actions reveal">
+            <a class="btn btn--wa btn--xl js-wa" href="#" data-msg="Merhaba, aracım için fiyat almak istiyorum."><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg> WhatsApp'tan Fiyat Sor</a>
+            <a class="btn btn--outline btn--xl js-dir" href="#"><svg class="ico" viewBox="0 0 24 24"><use href="#i-nav"/></svg> Yol Tarifi</a>
+          </div>
+          <a class="loc-tel js-tel" href="tel:+905321112233">veya arayın: <b class="js-phone">0532 111 22 33</b></a>
+        </div>
+        <div class="map reveal">
+          <iframe title="KARBON konum haritası" src="https://maps.google.com/maps?q=Be%C5%9Fevler%20K%C3%BC%C3%A7%C3%BCk%20Sanayi%20Sitesi%20Nil%C3%BCfer%20Bursa&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo"><span class="logo__mark"><svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg></span><span class="logo__text">KARBON<small>Oto Bakım & Detailing</small></span></a>
+      <nav><a href="#paketler">Paketler</a><a href="#once-sonra">Önce / Sonra</a><a href="#servis">Servis</a><a href="#konum">Konum</a><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+      <p>© <span id="year"></span> KARBON Oto Bakım · Nilüfer, Bursa</p>
+    </div>
+  </footer>
+
+  <!-- Sabit WhatsApp -->
+  <a class="fab js-wa" href="#fiyat" data-msg="Merhaba, aracım için fiyat almak istiyorum." aria-label="WhatsApp'tan fiyat sor">
+    <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>Fiyat Sor</span>
+  </a>
+
+  <!-- Kir dokusu için SVG filtresi -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="grime" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.03" numOctaves="4" seed="7" result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.27  0 0 0 0 0.17  0 0 0 -2.2 1.35" />
+    </filter>
+    <filter id="specks" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="turbulence" baseFrequency="0.9" numOctaves="1" seed="3" result="t" />
+      <feColorMatrix in="t" type="matrix" values="0 0 0 0 0.3  0 0 0 0 0.24  0 0 0 0 0.16  0 0 0 -9 4.2" />
+    </filter>
+  </svg>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M14 2 4 14h7l-2 8 11-13h-7l1-7Z"/></symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.47 9.47 0 0 1-4.83-1.32l-.35-.21-3.59.94.96-3.5-.23-.36a9.46 9.46 0 0 1-1.45-5.05c0-5.23 4.26-9.49 9.5-9.49 2.54 0 4.92.99 6.71 2.79a9.43 9.43 0 0 1 2.78 6.71c0 5.24-4.26 9.49-9.49 9.49m8.08-17.57A11.35 11.35 0 0 0 12.05.58C5.75.58.62 5.7.62 12c0 2.01.53 3.98 1.53 5.71L.53 23.62l6.05-1.59a11.4 11.4 0 0 0 5.46 1.39h.01c6.3 0 11.42-5.13 11.43-11.43 0-3.05-1.19-5.92-3.35-8.08"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path fill="currentColor" d="M21.7 2.3a1 1 0 0 0-1.05-.23l-18 7a1 1 0 0 0 .08 1.89l7.37 2.07 2.07 7.37a1 1 0 0 0 .93.73h.03a1 1 0 0 0 .93-.64l7-18a1 1 0 0 0-.36-1.19Z"/></symbol>
+      <symbol id="i-arrows" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5"/></symbol>
+      <symbol id="i-sedan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 15v-2l2-1 3-4h7l4 4 2 1v2h-2M7 15H5M17 15H9"/><circle cx="7" cy="15.5" r="1.8"/><circle cx="17" cy="15.5" r="1.8"/></g></symbol>
+      <symbol id="i-suv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 16v-4l2-5h11l3 4 2 1v4h-2M7 16H5M17 16H9M3 12h18"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/></g></symbol>
+      <symbol id="i-van" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 16V6h12l4 4 4 2v4h-2M6 16H4M16 16H8M14 6v6h8"/><circle cx="6" cy="16.5" r="1.8"/><circle cx="18" cy="16.5" r="1.8"/></g></symbol>
+      <symbol id="i-oil" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l2-2h4l7-2-5 7H9L7 15H3z"/><path d="M19 15c0 1.1-.9 2-2 2s-2-.9-2-2c0-1.2 2-3.5 2-3.5s2 2.3 2 3.5Z"/></g></symbol>
+      <symbol id="i-brake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M5 7a9 9 0 0 1 4-3" stroke-linecap="round" stroke-width="3"/></g></symbol>
+      <symbol id="i-tire" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></g></symbol>
+      <symbol id="i-snow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M4.9 7l14.2 10M4.9 17 19.1 7M9 4l3 2 3-2M9 20l3-2 3 2"/></g></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 13l2-3 2 2 2-4 2 5M8 21h8M12 17v4"/></g></symbol>
+      <symbol id="i-battery" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 4v3M17 4v3M7 13h3M15.5 11.5v3M14 13h3"/></g></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 16v-3l2-5h14l2 5v3"/><path d="M3 13h18"/><circle cx="7" cy="16.5" r="1.8"/><circle cx="17" cy="16.5" r="1.8"/></g></symbol>
+    </defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>
